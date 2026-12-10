@@ -1,0 +1,1 @@
+# Zero external third-party packages required; uses Python 3.10+ standard library only.

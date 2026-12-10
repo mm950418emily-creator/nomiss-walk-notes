@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: nomiss-walk-notes
+    runtime: python
+    plan: free
+    buildCommand: "python -m unittest discover -s tests -v"
+    startCommand: "python server.py"
